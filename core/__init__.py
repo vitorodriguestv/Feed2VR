@@ -1,0 +1,2 @@
+APP_NAME = "Feed2VR"
+VERSION = "0.5"

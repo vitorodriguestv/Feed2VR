@@ -1,0 +1,6 @@
+PySide6>=6.6.0
+feedparser>=6.0.11
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+Pillow>=10.2.0
+lxml>=5.1.0
